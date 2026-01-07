@@ -1,0 +1,30 @@
+#EXTM3U
+
+##### 🎬 KINO #####
+#EXTINF:-1 group-title="Kino",Pluto TV Movies
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5c363e0a3d4d8f32125992ec/master.m3u8
+
+#EXTINF:-1 group-title="Kino",Pluto Action
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/561d7d484dc7c8770484914a/master.m3u8
+
+##### ⚽ SPORT #####
+#EXTINF:-1 group-title="Sport",Pluto Sports
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/56340779a738201b4ccfeac9/master.m3u8
+
+#EXTINF:-1 group-title="Sport",Pluto Fight
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5812b7d3249444e05d09cc4c/master.m3u8
+
+##### 🧸 BOLALAR #####
+#EXTINF:-1 group-title="Bolalar",Pluto Kids
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5c12fe491c932b67bd8e3d4a/master.m3u8
+
+#EXTINF:-1 group-title="Bolalar",Anime All Day
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5812b3a4249444e05d09cc46/master.m3u8
+
+##### 📺 UMUMIY TV #####
+#EXTINF:-1 group-title="TV",Pluto News
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5e46e64dcf7e7b0009c28f16/master.m3u8
+
+##### 🌍 XALQARO
+#EXTINF:-1 group-title="Xalqaro",DW English
+https://dwstream5-lh.akamaihd.net/i/dwstream5_live@124540/master.m3u8
